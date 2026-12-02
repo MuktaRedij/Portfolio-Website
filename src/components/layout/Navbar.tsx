@@ -6,17 +6,37 @@ const links = [
   { href: "#skills", label: "Skills" },
   { href: "#projects", label: "Projects" },
   { href: "#experience", label: "Experience" },
+  { href: "#achievements", label: "Achievements" },
   { href: "#contact", label: "Contact" },
 ];
 
 export function Navbar() {
   const [scrolled, setScrolled] = useState(false);
   const [open, setOpen] = useState(false);
+  const [activeLink, setActiveLink] = useState("");
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 30);
     window.addEventListener("scroll", onScroll);
     return () => window.removeEventListener("scroll", onScroll);
+  }, []);
+
+  useEffect(() => {
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) setActiveLink(`#${entry.target.id}`);
+        });
+      },
+      { rootMargin: "-30% 0px -60% 0px" },
+    );
+
+    links.forEach(({ href }) => {
+      const section = document.querySelector(href);
+      if (section) observer.observe(section);
+    });
+
+    return () => observer.disconnect();
   }, []);
 
   return (
@@ -27,9 +47,7 @@ export function Navbar() {
     >
       <nav
         className={`mx-auto flex max-w-6xl items-center justify-between px-6 ${
-          scrolled
-            ? "glass rounded-full mx-4 md:mx-auto py-3 px-6"
-            : ""
+          scrolled ? "glass rounded-full mx-4 md:mx-auto py-3 px-6" : ""
         }`}
       >
         <a href="#hero" className="font-bold text-lg tracking-tight">
@@ -40,10 +58,17 @@ export function Navbar() {
             <a
               key={l.href}
               href={l.href}
-              className="text-sm text-muted-foreground hover:text-foreground transition-colors relative group"
+              aria-current={activeLink === l.href ? "location" : undefined}
+              className={`text-sm transition-colors relative group ${
+                activeLink === l.href ? "text-foreground" : "text-muted-foreground"
+              }`}
             >
               {l.label}
-              <span className="absolute -bottom-1 left-0 h-px w-0 bg-gradient-to-r from-primary to-accent transition-all group-hover:w-full" />
+              <span
+                className={`absolute -bottom-1 left-0 h-px bg-gradient-to-r from-primary to-accent transition-all ${
+                  activeLink === l.href ? "w-full" : "w-0 group-hover:w-full"
+                }`}
+              />
             </a>
           ))}
         </div>
@@ -71,8 +96,14 @@ export function Navbar() {
             <a
               key={l.href}
               href={l.href}
-              onClick={() => setOpen(false)}
-              className="block text-sm text-muted-foreground hover:text-foreground"
+              onClick={() => {
+                setOpen(false);
+                setActiveLink(l.href);
+              }}
+              aria-current={activeLink === l.href ? "location" : undefined}
+              className={`block text-sm ${
+                activeLink === l.href ? "text-foreground" : "text-muted-foreground"
+              }`}
             >
               {l.label}
             </a>

@@ -1,6 +1,6 @@
 import { useEffect, useState, useRef } from "react";
 import { BadgeCheck, ChevronLeft, ChevronRight, ExternalLink } from "lucide-react";
-import { SectionHeading } from "./SectionHeading";
+import { SectionHeading } from "../common/SectionHeading";
 
 type Certification = {
   title: string;

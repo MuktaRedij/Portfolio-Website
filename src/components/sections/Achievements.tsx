@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { Trophy, Rocket, Medal, type LucideIcon } from "lucide-react";
-import { SectionHeading } from "./SectionHeading";
+import { SectionHeading } from "../common/SectionHeading";
 
 const items = [
   { icon: Trophy, value: 10, decimals: 0, label: "Top 10 Finalist", sub: "Ashwamedh Hackathon" },

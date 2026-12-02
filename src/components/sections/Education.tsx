@@ -1,19 +1,19 @@
-import { GraduationCap, Award } from "lucide-react";
-import { SectionHeading } from "./SectionHeading";
+import { GraduationCap } from "lucide-react";
+import { SectionHeading } from "../common/SectionHeading";
 
 const items = [
   {
     degree: "B.Tech in Information Technology",
     school: "Vidyalankar Institute of Technology",
-    score: "CGPA: 9.93",
-    period: "2024 – Present",
-    featured: true,
+    score: "CGPA 9.90",
+    period: "2024 to 2027 (Expected)",
+    coursework: ["Data Structures", "OOP", "DBMS", "Data Warehousing", "SDLC"],
   },
   {
     degree: "Diploma in Information Technology",
     school: "Vidyalankar Polytechnic",
-    score: "Percentage: 90.31",
-    period: "2022 – 2024",
+    score: "90.31%",
+    period: "2022 to 2024",
   },
 ];
 
@@ -37,22 +37,14 @@ export function Education() {
                 <div className="ml-12 md:ml-0 md:w-1/2 glass glass-hover rounded-2xl p-6 space-y-3">
                   <div className="flex items-start justify-between gap-3">
                     <GraduationCap className="w-6 h-6 text-accent shrink-0" />
-                    <span className="text-xs text-muted-foreground">
-                      {it.period}
-                    </span>
+                    <span className="text-xs text-muted-foreground">{it.period}</span>
                   </div>
                   <h3 className="text-lg font-semibold">{it.degree}</h3>
                   <p className="text-sm text-muted-foreground">{it.school}</p>
-                  {it.featured ? (
-                    <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-gradient-to-r from-primary/20 to-accent/20 border border-primary/30">
-                      <Award className="w-4 h-4 text-primary" />
-                      <span className="text-sm font-semibold gradient-text">
-                        {it.score}
-                      </span>
-                    </div>
-                  ) : (
-                    <p className="text-sm font-medium text-foreground/90">
-                      {it.score}
+                  <p className="text-sm font-medium text-foreground/90">{it.score}</p>
+                  {it.coursework && (
+                    <p className="text-xs leading-relaxed text-muted-foreground">
+                      Coursework: {it.coursework.join(", ")}.
                     </p>
                   )}
                 </div>

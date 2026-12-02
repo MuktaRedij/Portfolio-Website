@@ -32,7 +32,7 @@ function NotFoundComponent() {
   );
 }
 
-function ErrorComponent({ error, reset }: { error: Error; reset: () => void }) {
+function ErrorComponent({ error, reset }: { error: unknown; reset: () => void }) {
   console.error(error);
   const router = useRouter();
 
@@ -72,18 +72,27 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Lovable App" },
-      { name: "description", content: "AI Forge Portfolio showcases Mukta Redij's AI and Full Stack development expertise through a modern, futuristic website." },
-      { name: "author", content: "Lovable" },
-      { property: "og:title", content: "Lovable App" },
-      { property: "og:description", content: "AI Forge Portfolio showcases Mukta Redij's AI and Full Stack development expertise through a modern, futuristic website." },
+      { title: "Mukta Redij | Software Developer, Data & AI" },
+      {
+        name: "description",
+        content:
+          "Portfolio of Mukta Redij, a B.Tech IT student building backend services, analytics dashboards and ML products with Python, FastAPI, React and SQL.",
+      },
+      { name: "author", content: "Mukta Redij" },
+      { property: "og:title", content: "Mukta Redij | Software Developer, Data & AI" },
+      {
+        property: "og:description",
+        content:
+          "Portfolio of Mukta Redij, a B.Tech IT student building backend services, analytics dashboards and ML products with Python, FastAPI, React and SQL.",
+      },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
-      { name: "twitter:site", content: "@Lovable" },
-      { name: "twitter:title", content: "Lovable App" },
-      { name: "twitter:description", content: "AI Forge Portfolio showcases Mukta Redij's AI and Full Stack development expertise through a modern, futuristic website." },
-      { property: "og:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/e202d1d1-3c4c-4e52-bcd0-1ca5e5ed1f5e/id-preview-7d54ab19--1482bad5-69a1-4cba-8094-1b0db35b24e0.lovable.app-1779722345011.png" },
-      { name: "twitter:image", content: "https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/e202d1d1-3c4c-4e52-bcd0-1ca5e5ed1f5e/id-preview-7d54ab19--1482bad5-69a1-4cba-8094-1b0db35b24e0.lovable.app-1779722345011.png" },
+      { name: "twitter:title", content: "Mukta Redij | Software Developer, Data & AI" },
+      {
+        name: "twitter:description",
+        content:
+          "Portfolio of Mukta Redij, a B.Tech IT student building backend services, analytics dashboards and ML products with Python, FastAPI, React and SQL.",
+      },
     ],
     links: [
       {

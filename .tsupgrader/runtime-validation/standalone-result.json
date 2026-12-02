@@ -1,0 +1,151 @@
+{
+  "planHash": "fa16757dd7f31a7758499cc8e4b32156ab10d5be099335d0f7b92e5ceee6f621",
+  "phase": "standalone",
+  "recordedAtUtc": "2026-12-02T10:01:41.3107545Z",
+  "retryCount": 2,
+  "resetBaseline": false,
+  "complete": true,
+  "result": {
+    "setupSucceeded": true,
+    "setupDurationMs": 0,
+    "setupFailureOutput": null,
+    "assertions": [
+      {
+        "name": "tests-pass",
+        "kind": "process",
+        "verificationMethod": "test-results",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 0,
+        "outputSample": "\r\n\u003E test\r\n\u003E vitest run\r\n\r\n\r\n RUN  v5.1.2 C:/Users/Mukta/Downloads/mukta-redij-main/mukta-redij-main\r\n\r\n\r\n Test Files  1 passed (1)\r\n      Tests  2 passed (2)\r\n   Start at  15:27:16\r\n   Duration  2.41s (import 69%, transform 15%, tests 12%, worker 5%)\r\n\r\n",
+        "durationMs": 30594,
+        "testResults": {
+          "testFramework": "vitest",
+          "runnerDetectedFrom": "package_json",
+          "testsTotal": 2,
+          "testsPassed": 2,
+          "testsFailed": 0,
+          "testsSkipped": 0,
+          "parseFailed": false
+        }
+      },
+      {
+        "name": "typecheck",
+        "kind": "process",
+        "verificationMethod": "exit-code",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 0,
+        "outputSample": "\r\n\u003E typecheck\r\n\u003E tsc --noEmit\r\n\r\n",
+        "durationMs": 40766
+      },
+      {
+        "name": "production-build",
+        "kind": "process",
+        "verificationMethod": "exit-code",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": 0,
+        "outputSample": "\r\n\u003E build\r\n\u003E vite build\r\n\r\n\u001B[36mvite v7.3.3 \u001B[32mbuilding client environment for production...\u001B[36m\u001B[39m\r\ntransforming...\r\n\u001B[32m\u2713\u001B[39m 1931 modules transformed.\r\nrendering chunks...\r\ncomputing gzip size...\r\n\u001B[2mdist/client/\u001B[22m\u001B[32m.assetsignore                            \u001B[39m\u001B[1m\u001B[2m  0.02 kB\u001B[22m\u001B[1m\u001B[22m\r\n\u001B[2mdist/client/\u001B[22m\u001B[32massets/mukta-professional-BuTH0EnR.jpeg  \u001B[39m\u001B[1m\u001B[2m 47.43 kB\u001B[22m\u001B[1m\u001B[22m\r\n\u001B[2mdist/client/\u001B[22m\u001B[35massets/styles-DKQ3IbP4.css               \u001B[39m\u001B[1m\u001B[2m103.65 kB\u001B[22m\u001B[1m\u001B[22m\u001B[2m \u2502 gzip:  16.26 kB\u001B[22m\r\n\u001B[2mdist/client/\u001B[22m\u001B[36massets/index-D49PgTvN.js                 \u001B[39m\u001B[1m\u001B[2m 58.10 kB\u001B[22m\u001B[1m\u001B[22m\u001B[2m \u2502 gzip:  16.42 kB\u001B[22m\r\n\u001B[2mdist/client/\u001B[22m\u001B[36massets/index-CroNKYo9.js                 \u001B[39m\u001B[1m\u001B[2m346.22 kB\u001B[22m\u001B[1m\u001B[22m\u001B[2m \u2502 gzip: 112.51 kB\u001B[22m\r\n\u001B[32m\u2713 built in 27.42s\u001B[39m\r\n\u001B[36mvite v7.3.3 \u001B[32mbuilding ssr environment for production...\u001B[36m\u001B[39m\r\ntransforming...\r\n\u001B[32m\u2713\u001B[39m 1993 modules transformed.\r\nrendering chunks...\r\n\u001B[2mdist/server/\u001B[22m\u001B[32mwrangler.json                                  \u001B[39m\u001B[1m\u001B[2m  1.30 kB\u001B[22m\u001B[1m\u001B[22m\r\n\u001B[2mdist/server/\u001B[22m\u001B[32m.vite/manifest.json                            \u001B[39m\u001B[1m\u001B[2m  2.45 kB\u001B[22m\u001B[1m\u001B[22m\r\n\u001B[2mdist/server/\u001B[22m\u001B[32massets/mukta-professional-BuTH0EnR.jpeg        \u001B[39m\u001B[1m\u001B[2m 47.43 kB\u001B[22m\u001B[1m\u001B[22m\r\n\u001B[2mdist/server/\u001B[22m\u001B[35massets/styles-DKQ3IbP4.css                     \u001B[39m\u001B[1m\u001B[2m103.65 kB\u001B[22m\u001B[1m\u001B[22m\r\n\u001B[2mdist/server/\u001B[22m\u001B[36mindex.js                                       \u001B[39m\u001B[1m\u001B[2m  0.10 kB\u001B[22m\u001B[1m\u001B[22m\r\n\u001B[2mdist/server/\u001B[22m\u001B[36massets/empty-plugin-adapters-BFgPZ6_d.js       \u001B[39m\u001B[1m\u001B[2m  0.13 kB\u001B[22m\u001B[1m\u001B[22m\r\n\u001B[2mdist/server/\u001B[22m\u001B[36massets/_tanstack-start-manifest_v-B-UAP3Fk.js  \u001B[39m\u001B[1m\u001B[2m  0.50 kB\u001B[22m\u001B[1m\u001B[22m\r\n\u001B[2mdist/server/\u001B[22m\u001B[36massets/start-Czwrohcn.js                       \u001B[39m\u001B[1m\u001B[2m  1.47 kB\u001B[22m\u001B[1m\u001B[22m\r\n\u001B[2mdist/server/\u001B[22m\u001B[36massets/worker-entry-DVd5eDgd.js                \u001B[39m\u001B[1m\u001B[2m 21.31 kB\u001B[22m\u001B[1m\u001B[22m\r\n\u001B[2mdist/server/\u001B[22m\u001B[36massets/index-LObpWhH8.js                       \u001B[39m\u001B[1m\u001B[2m 93.68 kB\u001B[22m\u001B[1m\u001B[22m\r\n\u001B[2mdist/server/\u001B[22m\u001B[36massets/router-BwFzHzxM.js                      \u001B[39m\u001B[1m\u001B[2m159.52 kB\u001B[22m\u001B[1m\u001B[22m\r\n\u001B[2mdist/server/\u001B[22m\u001B[36massets/server-vCqDPKik.js                      \u001B[39m\u001B[1m\u001B[33m828.60 kB\u001B[39m\u001B[22m\r\n\u001B[32m\u2713 built in 27.90s\u001B[39m\r\n",
+        "durationMs": 83779
+      },
+      {
+        "name": "home-route-returns-200",
+        "kind": "http-probe",
+        "verificationMethod": "http-status",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": null,
+        "outputSample": "HTTP 200\n\u003C!DOCTYPE html\u003E\u003Chtml lang=\u0022en\u0022\u003E\u003Chead\u003E\u003Cmeta charSet=\u0022utf-8\u0022/\u003E\u003Cmeta name=\u0022viewport\u0022 content=\u0022width=device-width, initial-scale=1\u0022/\u003E\u003Clink rel=\u0022preload\u0022 as=\u0022image\u0022 href=\u0022/src/assets/mukta-professional.jpeg\u0022/\u003E\u003Clink rel=\u0022stylesheet\u0022 href=\u0022/src/styles.css\u0022 data-precedence=\u0022default\u0022/\u003E\u003Clink rel=\u0022stylesheet\u0022 href=\u0022https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800\u0026amp;display=swap\u0022 data-precedence=\u0022default\u0022/\u003E\u003Clink rel=\u0022stylesheet\u0022 href=\u0022/@tanstack-start/styles.css?routes=__root__%2C%2F\u0022 data-tanstack-router-dev-styles=\u0022true\u0022 data-precedence=\u0022default\u0022/\u003E\u003Ctitle\u003EMukta Redij | Software Developer, Data \u0026amp; AI\u003C/title\u003E\u003Cmeta name=\u0022author\u0022 content=\u0022Mukta Redij\u0022/\u003E\u003Cmeta property=\u0022og:type\u0022 content=\u0022website\u0022/\u003E\u003Cmeta name=\u0022twitter:card\u0022 content=\u0022summary\u0022/\u003E\u003Cmeta name=\u0022twitter:title\u0022 content=\u0022Mukta Redij | Software Developer, Data \u0026amp; AI\u0022/\u003E\u003Cmeta name=\u0022twitter:description\u0022 content=\u0022Portfolio of Mukta Redij, a B.Tech IT student building backend services, analytics dashboards and ML products with Python, FastAPI, React and SQL.\u0022/\u003E\u003Cmeta name=\u0022description\u0022 content=\u0022Portfolio of Mukta Redij, a B.Tech IT student building backend services, analytics dashboards and ML products with Python, FastAPI, React and SQL.\u0022/\u003E\u003Cmeta property=\u0022og:title\u0022 content=\u0022Mukta Redij | Software Developer, Data \u0026amp; AI\u0022/\u003E\u003Cmeta property=\u0022og:description\u0022 content=\u0022Portfolio of Mukta Redij, a B.Tech IT student building backend services, analytics dashboards and ML products with Python, FastAPI, React and SQL.\u0022/\u003E\u003Clink rel=\u0022modulepreload\u0022 href=\u0022/@id/virtual:tanstack-start-dev-client-entry\u0022/\u003E\u003C/head\u003E\u003Cbody\u003E\u003C!--$--\u003E\u003Cdiv class=\u0022relative min-h-screen overflow-x-hidden\u0022\u003E\u003Cdiv class=\u0022pointer-events-none fixed inset-0 overflow-hidden z-0\u0022\u003E\u003Cspan class=\u0022absolute rounded-full\u0022 style=\u0022width:1.7571347824948955px;height:1.7571347824948955px;left:41.32994779250282%;bottom:-10px;background:oklch(0.6 0.22 260);box-shadow:0 0 7.028539129979582px currentColor;color:oklch(0.6 0.22 260);animation:particle 20.238784408191158s linear 13.009315876510591s infinite\u0022\u003E\u003C/span\u003E\u003Cspan class=\u0022absolute rounded-full\u0022 style=\u0022width:3.5584651970295353px;height:3.5584651970295353px;left:30.597855331500277%;bottom:-10px;background:oklch(0.65 0.25 290);box-shadow:0 0 14.233860788118141px currentColor;color:oklch(0.65 0.25 290);animation:particle 29.687199595121463s linear 17.60239710368649s infinite\u0022\u003E\u003C/span\u003E\u003Cspan class=\u0022absolute rounded-full\u0022 style=\u0022width:1.2484493293103482px;height:1.2484493293103482px;left:60.370347531857895%;bottom:-10px;background:oklch(0.65 0.25 290);box-shadow:0 0 4.993797317241393px currentColor;color:oklch(0.65 0.25 290);animation:particle 16.262861312998908s linear 14.137220934922723s infinite\u0022\u003E\u003C/span\u003E\u003Cspan class=\u0022absolute rounded-full\u0022 style=\u0022width:2.9641079370900933px;height:2.9641079370900933px;left:27.06107539797612%;bottom:-10px;background:oklch(0.6 0.22 260);box-shadow:0 0 11.856431748360373px currentColor;color:oklch(0.6 0.22 260);animation:particle 25.44109756142967s linear 1.2068484507744892s infinite\u0022\u003E\u003C/span\u003E\u003Cspan class=\u0022absolute rounded-full\u0022 style=\u0022width:1.8648726901333736px;height:1.8648726901333736px;left:41.11250784035379%;bottom:-10px;background:oklch(0.65 0.25 290);box-shadow:0 0 7.459490760533495px currentColor;color:oklch(0.65 0.25 290);animation:particle 26.12831859990511s linear 0.06856810330175156s infinite\u0022\u003E\u003C/span\u003E\u003Cspan class=\u0022absolute rounded-full\u0022 style=\u0022width:2.447029181307458px;height:2.447029181307458px;left:13.943723093877535%;bottom:-10px;background:oklch(0.6 0.22 260);box-shadow:0 0 9.788116725229832px currentColor;color:oklch(0.6 0.22 260);animation:particle 23.11364817480663s linear 5.583217439699329s infinite\u0022\u003E\u003C/span\u003E\u003Cspan class=\u0022absolute rounded-full\u0022 style=\u0022width:1.2163409504179943px;height:1.2163409504179943px;left:91.49264414901036%;bottom:-10px;background:oklch(0.65 0.25 290);box-shadow:0 0 4.865363801671977px currentColor;color:oklch(0.65 0.25 290);animation:particle 21.646826797498267s linear 8.582781754190584s infinite\u0022\u003E\u003C/span\u003E\u003Cspan class=\u0022absolute rounded-full\u0022 style=\u0022width:2.902526956731665px;height:2.902526956731665px;left:5\n\u2026[truncated]",
+        "durationMs": 97476
+      },
+      {
+        "name": "home-route-renders-page-title",
+        "kind": "http-probe",
+        "verificationMethod": "output-contains",
+        "passed": true,
+        "timedOut": false,
+        "skipped": false,
+        "skippedReason": null,
+        "exitCode": null,
+        "outputSample": "HTTP 200\n\u003C!DOCTYPE html\u003E\u003Chtml lang=\u0022en\u0022\u003E\u003Chead\u003E\u003Cmeta charSet=\u0022utf-8\u0022/\u003E\u003Cmeta name=\u0022viewport\u0022 content=\u0022width=device-width, initial-scale=1\u0022/\u003E\u003Clink rel=\u0022preload\u0022 as=\u0022image\u0022 href=\u0022/src/assets/mukta-professional.jpeg\u0022/\u003E\u003Clink rel=\u0022stylesheet\u0022 href=\u0022/src/styles.css\u0022 data-precedence=\u0022default\u0022/\u003E\u003Clink rel=\u0022stylesheet\u0022 href=\u0022https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800\u0026amp;display=swap\u0022 data-precedence=\u0022default\u0022/\u003E\u003Clink rel=\u0022stylesheet\u0022 href=\u0022/@tanstack-start/styles.css?routes=__root__%2C%2F\u0022 data-tanstack-router-dev-styles=\u0022true\u0022 data-precedence=\u0022default\u0022/\u003E\u003Ctitle\u003EMukta Redij | Software Developer, Data \u0026amp; AI\u003C/title\u003E\u003Cmeta name=\u0022author\u0022 content=\u0022Mukta Redij\u0022/\u003E\u003Cmeta property=\u0022og:type\u0022 content=\u0022website\u0022/\u003E\u003Cmeta name=\u0022twitter:card\u0022 content=\u0022summary\u0022/\u003E\u003Cmeta name=\u0022twitter:title\u0022 content=\u0022Mukta Redij | Software Developer, Data \u0026amp; AI\u0022/\u003E\u003Cmeta name=\u0022twitter:description\u0022 content=\u0022Portfolio of Mukta Redij, a B.Tech IT student building backend services, analytics dashboards and ML products with Python, FastAPI, React and SQL.\u0022/\u003E\u003Cmeta name=\u0022description\u0022 content=\u0022Portfolio of Mukta Redij, a B.Tech IT student building backend services, analytics dashboards and ML products with Python, FastAPI, React and SQL.\u0022/\u003E\u003Cmeta property=\u0022og:title\u0022 content=\u0022Mukta Redij | Software Developer, Data \u0026amp; AI\u0022/\u003E\u003Cmeta property=\u0022og:description\u0022 content=\u0022Portfolio of Mukta Redij, a B.Tech IT student building backend services, analytics dashboards and ML products with Python, FastAPI, React and SQL.\u0022/\u003E\u003Clink rel=\u0022modulepreload\u0022 href=\u0022/@id/virtual:tanstack-start-dev-client-entry\u0022/\u003E\u003C/head\u003E\u003Cbody\u003E\u003C!--$--\u003E\u003Cdiv class=\u0022relative min-h-screen overflow-x-hidden\u0022\u003E\u003Cdiv class=\u0022pointer-events-none fixed inset-0 overflow-hidden z-0\u0022\u003E\u003Cspan class=\u0022absolute rounded-full\u0022 style=\u0022width:3.7319591053436607px;height:3.7319591053436607px;left:70.85871842861245%;bottom:-10px;background:oklch(0.6 0.22 260);box-shadow:0 0 14.927836421374643px currentColor;color:oklch(0.6 0.22 260);animation:particle 17.122912323504618s linear 1.2426479499368148s infinite\u0022\u003E\u003C/span\u003E\u003Cspan class=\u0022absolute rounded-full\u0022 style=\u0022width:3.795954094330685px;height:3.795954094330685px;left:60.28466173732435%;bottom:-10px;background:oklch(0.65 0.25 290);box-shadow:0 0 15.18381637732274px currentColor;color:oklch(0.65 0.25 290);animation:particle 28.033653785342167s linear 4.582286611173123s infinite\u0022\u003E\u003C/span\u003E\u003Cspan class=\u0022absolute rounded-full\u0022 style=\u0022width:1.282646467876757px;height:1.282646467876757px;left:19.323803562336938%;bottom:-10px;background:oklch(0.6 0.22 260);box-shadow:0 0 5.130585871507028px currentColor;color:oklch(0.6 0.22 260);animation:particle 25.743577907757924s linear 14.615107946604022s infinite\u0022\u003E\u003C/span\u003E\u003Cspan class=\u0022absolute rounded-full\u0022 style=\u0022width:2.1315507253896357px;height:2.1315507253896357px;left:75.59717079837563%;bottom:-10px;background:oklch(0.6 0.22 260);box-shadow:0 0 8.526202901558543px currentColor;color:oklch(0.6 0.22 260);animation:particle 16.51841673294412s linear 19.2627581171159s infinite\u0022\u003E\u003C/span\u003E\u003Cspan class=\u0022absolute rounded-full\u0022 style=\u0022width:1.5480664107153699px;height:1.5480664107153699px;left:24.215828174018593%;bottom:-10px;background:oklch(0.65 0.25 290);box-shadow:0 0 6.1922656428614795px currentColor;color:oklch(0.65 0.25 290);animation:particle 24.256747402680347s linear 19.589624195574803s infinite\u0022\u003E\u003C/span\u003E\u003Cspan class=\u0022absolute rounded-full\u0022 style=\u0022width:3.593288825699421px;height:3.593288825699421px;left:79.60018473748318%;bottom:-10px;background:oklch(0.6 0.22 260);box-shadow:0 0 14.373155302797684px currentColor;color:oklch(0.6 0.22 260);animation:particle 28.84973407963976s linear 10.918234859611982s infinite\u0022\u003E\u003C/span\u003E\u003Cspan class=\u0022absolute rounded-full\u0022 style=\u0022width:3.973400623566513px;height:3.973400623566513px;left:20.241536159466435%;bottom:-10px;background:oklch(0.6 0.22 260);box-shadow:0 0 15.893602494266052px currentColor;color:oklch(0.6 0.22 260);animation:particle 27.446139191673094s linear 7.755781832886706s infinite\u0022\u003E\u003C/span\u003E\u003Cspan class=\u0022absolute rounded-full\u0022 style=\u0022width:3.909971366706313px;height:3.909971366706313px;left:92.7092497\n\u2026[truncated]",
+        "durationMs": 39828
+      }
+    ],
+    "executions": [
+      {
+        "source": "tests-pass",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.CMD",
+        "args": [
+          "test"
+        ],
+        "cwd": "C:\\Users\\Mukta\\Downloads\\mukta-redij-main\\mukta-redij-main",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32"
+      },
+      {
+        "source": "typecheck",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.CMD",
+        "args": [
+          "run",
+          "typecheck"
+        ],
+        "cwd": "C:\\Users\\Mukta\\Downloads\\mukta-redij-main\\mukta-redij-main",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32"
+      },
+      {
+        "source": "production-build",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.CMD",
+        "args": [
+          "run",
+          "build"
+        ],
+        "cwd": "C:\\Users\\Mukta\\Downloads\\mukta-redij-main\\mukta-redij-main",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32"
+      },
+      {
+        "source": "home-route-returns-200",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.CMD",
+        "args": [
+          "run",
+          "dev",
+          "--",
+          "--port",
+          "8765"
+        ],
+        "cwd": "C:\\Users\\Mukta\\Downloads\\mukta-redij-main\\mukta-redij-main",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32"
+      },
+      {
+        "source": "home-route-renders-page-title",
+        "resolvedExecutable": "C:\\Program Files\\nodejs\\npm.CMD",
+        "args": [
+          "run",
+          "dev",
+          "--",
+          "--port",
+          "8765"
+        ],
+        "cwd": "C:\\Users\\Mukta\\Downloads\\mukta-redij-main\\mukta-redij-main",
+        "env": {},
+        "prependPath": [],
+        "platform": "win32"
+      }
+    ]
+  }
+}

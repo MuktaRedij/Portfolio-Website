@@ -1,31 +1,30 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { Particles } from "@/components/Particles";
-import { Navbar } from "@/components/Navbar";
-import { Hero } from "@/components/Hero";
-import { About } from "@/components/About";
-import { Education } from "@/components/Education";
-import { Skills } from "@/components/Skills";
-import { Projects } from "@/components/Projects";
-import { Experience } from "@/components/Experience";
-import { Certifications } from "@/components/Certifications";
-import { Achievements } from "@/components/Achievements";
-import { Contact } from "@/components/Contact";
-import { Footer } from "@/components/Footer";
+import { Footer } from "@/components/layout/Footer";
+import { Navbar } from "@/components/layout/Navbar";
+import { Particles } from "@/components/layout/Particles";
+import { About } from "@/components/sections/About";
+import { CertificationsAchievements } from "@/components/sections/CertificationsAchievements";
+import { Contact } from "@/components/sections/Contact";
+import { Education } from "@/components/sections/Education";
+import { Experience } from "@/components/sections/Experience";
+import { Hero } from "@/components/sections/Hero";
+import { Projects } from "@/components/sections/Projects";
+import { Skills } from "@/components/sections/Skills";
 
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Mukta Redij — AI & Full Stack Developer" },
+      { title: "Mukta Redij | Software Developer, Data & AI" },
       {
         name: "description",
         content:
-          "Portfolio of Mukta Redij — AI & Full Stack Developer building intelligent systems with Python, FastAPI, React.js, and Machine Learning.",
+          "Portfolio of Mukta Redij, a B.Tech IT student building backend services, analytics dashboards and ML products with Python, FastAPI, React and SQL.",
       },
-      { property: "og:title", content: "Mukta Redij — AI & Full Stack Developer" },
+      { property: "og:title", content: "Mukta Redij | Software Developer, Data & AI" },
       {
         property: "og:description",
         content:
-          "Building intelligent AI-powered systems, scalable backend architectures, and modern web applications.",
+          "Portfolio of Mukta Redij, a B.Tech IT student building backend services, analytics dashboards and ML products with Python, FastAPI, React and SQL.",
       },
     ],
     links: [
@@ -50,8 +49,7 @@ function Index() {
         <Skills />
         <Projects />
         <Experience />
-        <Certifications />
-        <Achievements />
+        <CertificationsAchievements />
         <Contact />
       </main>
       <Footer />

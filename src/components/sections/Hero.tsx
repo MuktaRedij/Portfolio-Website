@@ -1,5 +1,11 @@
-import { Download, Mail, FolderGit2 } from "lucide-react";
+import { Download, FolderGit2, Github, Linkedin, Mail, MapPin } from "lucide-react";
 import muktaPhoto from "@/assets/mukta-professional.jpeg";
+
+const socialLinks = [
+  { icon: Github, href: "https://github.com/MuktaRedij", label: "GitHub" },
+  { icon: Linkedin, href: "https://www.linkedin.com/in/mukta-redij", label: "LinkedIn" },
+  { icon: Mail, href: "mailto:redijmukta04@gmail.com", label: "Email" },
+];
 
 export function Hero() {
   return (
@@ -19,7 +25,7 @@ export function Hero() {
             >
               <img
                 src={muktaPhoto}
-                alt="Mukta Redij — AI & Full Stack Developer"
+                alt="Mukta Redij"
                 className="
                   absolute inset-1
                   rounded-full
@@ -38,23 +44,19 @@ export function Hero() {
 
         {/* RIGHT — content */}
         <div className="space-y-6 order-2 md:order-2 animate-[fade-in-up_1s_ease-out_forwards]">
-          <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full glass text-xs text-muted-foreground">
-            <span className="relative flex h-2 w-2">
-              <span className="absolute inline-flex h-full w-full rounded-full bg-primary opacity-75 animate-ping" />
-              <span className="relative inline-flex rounded-full h-2 w-2 bg-primary" />
-            </span>
-            Available for internships & roles
+          <div className="inline-flex items-center gap-2 text-sm text-muted-foreground">
+            <MapPin className="h-4 w-4 text-primary" />
+            Mumbai, India
           </div>
           <h1 className="text-5xl md:text-7xl font-bold tracking-tight leading-[1.05]">
             Mukta <span className="gradient-text">Redij</span>
           </h1>
           <h2 className="text-xl md:text-2xl font-medium text-foreground/90">
-            AI & Full Stack Developer
+            Software Developer | Data & AI
           </h2>
           <p className="text-base md:text-lg text-muted-foreground max-w-xl leading-relaxed">
-            Building intelligent AI-powered systems, scalable backend
-            architectures, and modern web applications using Python, FastAPI,
-            React.js, and Machine Learning.
+            B.Tech IT student who builds backend services, analytics dashboards and ML-driven
+            products, from REST APIs to machine learning models.
           </p>
           <div className="flex flex-wrap gap-3 pt-2">
             <a
@@ -65,7 +67,7 @@ export function Hero() {
               View Projects
             </a>
             <a
-              href="https://drive.google.com/file/d/1xnbklAGqcPoOaU4LS5bzPjF7ZNlVRqlR/view?usp=sharing"
+              href="https://drive.google.com/file/d/15eMxEgdpbjqZHuLBNAyHCSpTa23kan4t/view?usp=sharing"
               className="inline-flex items-center gap-2 px-6 py-3 rounded-full glass glass-hover text-sm font-medium"
             >
               <Download className="w-4 h-4" />
@@ -78,6 +80,20 @@ export function Hero() {
               <Mail className="w-4 h-4" />
               Contact Me
             </a>
+          </div>
+          <div className="flex items-center gap-3 pt-1">
+            {socialLinks.map(({ icon: Icon, href, label }) => (
+              <a
+                key={label}
+                href={href}
+                target={href.startsWith("http") ? "_blank" : undefined}
+                rel={href.startsWith("http") ? "noopener noreferrer" : undefined}
+                aria-label={label}
+                className="flex h-10 w-10 items-center justify-center rounded-full glass glass-hover text-muted-foreground hover:text-primary"
+              >
+                <Icon className="h-4 w-4" />
+              </a>
+            ))}
           </div>
         </div>
       </div>
