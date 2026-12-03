@@ -67,7 +67,7 @@ export function Hero() {
               View Projects
             </a>
             <a
-              href="https://drive.google.com/file/d/15eMxEgdpbjqZHuLBNAyHCSpTa23kan4t/view?usp=sharing"
+              href="https://drive.google.com/file/d/19PoyIWOBtUhr3u10lde8CBGDEjdYnc2d/view?usp=sharing"
               className="inline-flex items-center gap-2 px-6 py-3 rounded-full glass glass-hover text-sm font-medium"
             >
               <Download className="w-4 h-4" />
